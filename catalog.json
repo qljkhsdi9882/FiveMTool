@@ -1,11 +1,11 @@
 {
   "version": 2,
   "app": {
-    "version": "2.5.1",
-    "url": "https://github.com/qljkhsdi9882/FiveMTool/releases/download/app-v2.5.1/FiveMTool.exe",
-    "size": 66771341,
-    "sha256": "4e10cffb7c4e096709e627c90e9bb2aed5502117394100d1f992dae544023aad",
-    "notes": "Statut « À jour » dans la barre latérale"
+    "version": "2.5.2",
+    "url": "https://github.com/qljkhsdi9882/FiveMTool/releases/download/app-v2.5.2/FiveMTool.exe",
+    "size": 66886010,
+    "sha256": "df6e264ee86e7c64a60373518241f79db5c972f87694fc260ce4aa6386a40798",
+    "notes": "Pilote graphique : profil potato réservé aux cartes NVIDIA"
   },
   "mods": [
     { "name": "Low Vegetation", "file": "Low_Vegetation__Texture.rpf", "description": "Végétation de toute la map allégée : herbes, buissons, plantes du désert et pierres (modèles + textures)", "size": 417953792, "sha256": "effb0e29a6c1671a5e2394e93c57a5e07fc1b6870d2de49bed7cc9144245cbff" },
