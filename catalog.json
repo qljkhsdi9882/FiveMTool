@@ -1,25 +1,25 @@
 {
   "version": 2,
   "app": {
-    "version": "2.5.3",
-    "url": "https://github.com/qljkhsdi9882/FiveMTool/releases/download/app-v2.5.3/FiveMTool.exe",
-    "size": 66886010,
-    "sha256": "6065630b2f32b5cc183268392356f6c5d69e773ec0e83ae8ba0417866bb051bf",
-    "notes": "Pilote graphique simplifié : un bouton pour le mode potato. Descriptions des mods raccourcies."
+    "version": "2.6.0",
+    "url": "https://github.com/qljkhsdi9882/FiveMTool/releases/download/app-v2.6.0/FiveMTool.exe",
+    "size": 66774267,
+    "sha256": "bee38bd345dff1db768252ecce33b156f3a2fd03252dc09818469257a18cd71b",
+    "notes": "Écran de lancement animé. Mods FiveM rangés en sous-catégories et affichés en cartes. Barre latérale repliable."
   },
   "mods": [
-    { "name": "Low Vegetation", "file": "Low_Vegetation__Texture.rpf", "description": "Végétation allégée sur toute la map", "size": 417953792, "sha256": "effb0e29a6c1671a5e2394e93c57a5e07fc1b6870d2de49bed7cc9144245cbff" },
-    { "name": "FPS Roads", "file": "FPS.roads.rpf", "description": "Routes allégées sur toute la map", "size": 406281728, "sha256": "7ae5aae0b7ceb0675fe25419c277b5a19878b90ae23e76e93eca6ca210e068a4" },
-    { "name": "Neiv ResizeM", "file": "neiv_ResizeM.rpf", "description": "Textures des PNJ réduites", "size": 239702016, "sha256": "24526e67496df5c442f05cf71320e7a2da2af00f5bc039bd3d4ab4ba883f38f8" },
-    { "name": "Opti by Elmo", "file": "optiBy_Elmo.rpf", "description": "Nord de la map allégé", "size": 116750336, "sha256": "e82ea3468c1b3dc2552e6b590fd721565d95f6dbdb9ec2a4d1a73b492126f0c0" },
-    { "name": "Opti Sandy", "file": "optisandy.rpf", "description": "Sandy Shores optimisé", "size": 112694272, "sha256": "b5a533a2a78e2b87a3cb7b764f54ea118dca419f4b56ef22e54b1dca0674fc97" },
-    { "name": "Neiv Lotnia Dark", "file": "neiv_lotniadark.rpf", "description": "Aérodrome de Sandy simplifié, textures sombres", "size": 23165440, "sha256": "e633f1f3ba256b0e5c2252801036ee237804b7f2e8af873db41ce5ad25271e81", "conflicts": [ "neiv_lotnia.rpf" ] },
-    { "name": "Neiv Cacti", "file": "neiv_cacti.rpf", "description": "Cactus et arbres du désert simplifiés", "size": 5577728, "sha256": "102e430113c77498b7dbf4d78d907dd5290d1e73eab94b1fa51e71340f27e576" },
-    { "name": "Neiv Lotnia", "file": "neiv_lotnia.rpf", "description": "Aérodrome de Sandy simplifié", "size": 4792832, "sha256": "29a19df994e65763e4ef4397e4a1278f1f1d859c328bbd6baaee285971de60fb", "conflicts": [ "neiv_lotniadark.rpf" ] },
-    { "name": "Kościół Opti", "file": "ofhe_kosciol_opti.rpf", "description": "Église du nord de la map allégée", "size": 4761088, "sha256": "ac18f5de83d09105477da24c057f189b301103483d8ab4216a9fcb1086b3696f" },
-    { "name": "Neiv Props", "file": "neiv_props.rpf", "description": "Herbes et petits décors simplifiés", "size": 165376, "sha256": "727b3462f5eb6575678bbabf8ee7743306b90f9188d21d04c51ae0dd8694884e" },
-    { "name": "Neiv Movable Objects", "file": "neiv_movableobj.rpf", "description": "Objets cassables simplifiés", "size": 143872, "sha256": "6845247f4812971626cd07f0cf6f2d1800bcd39b3964f41b9c7ef54d282477ad" },
-    { "name": "Neiv Remove 2D LOD", "file": "neiv_remove2dlod.rpf", "description": "Supprime les arbres plats au loin", "size": 2560, "sha256": "201bee28e5eb07bb09f8cf9a194edf66bc6819670b27762b58e6a8a5939a3400" },
-    { "name": "Neiv Low Render", "file": "neiv_lowrender.rpf", "description": "Décor lointain allégé", "size": 1536, "sha256": "7964fd9cb54e70a1637ca9f14240c8a58bfa260a82b5dbb21dbb2b740a021211" }
+    { "name": "Low Vegetation", "file": "Low_Vegetation__Texture.rpf", "category": "opti", "description": "Végétation allégée sur toute la map", "size": 417953792, "sha256": "effb0e29a6c1671a5e2394e93c57a5e07fc1b6870d2de49bed7cc9144245cbff" },
+    { "name": "FPS Roads", "file": "FPS.roads.rpf", "category": "routes", "description": "Routes allégées sur toute la map", "size": 406281728, "sha256": "7ae5aae0b7ceb0675fe25419c277b5a19878b90ae23e76e93eca6ca210e068a4" },
+    { "name": "Neiv ResizeM", "file": "neiv_ResizeM.rpf", "category": "opti", "description": "Textures des PNJ réduites", "size": 239702016, "sha256": "24526e67496df5c442f05cf71320e7a2da2af00f5bc039bd3d4ab4ba883f38f8" },
+    { "name": "Opti by Elmo", "file": "optiBy_Elmo.rpf", "category": "opti", "description": "Nord de la map allégé", "size": 116750336, "sha256": "e82ea3468c1b3dc2552e6b590fd721565d95f6dbdb9ec2a4d1a73b492126f0c0" },
+    { "name": "Opti Sandy", "file": "optisandy.rpf", "category": "opti", "description": "Sandy Shores optimisé", "size": 112694272, "sha256": "b5a533a2a78e2b87a3cb7b764f54ea118dca419f4b56ef22e54b1dca0674fc97" },
+    { "name": "Neiv Lotnia Dark", "file": "neiv_lotniadark.rpf", "category": "opti", "description": "Aérodrome de Sandy simplifié, textures sombres", "size": 23165440, "sha256": "e633f1f3ba256b0e5c2252801036ee237804b7f2e8af873db41ce5ad25271e81", "conflicts": [ "neiv_lotnia.rpf" ] },
+    { "name": "Neiv Cacti", "file": "neiv_cacti.rpf", "category": "opti", "description": "Cactus et arbres du désert simplifiés", "size": 5577728, "sha256": "102e430113c77498b7dbf4d78d907dd5290d1e73eab94b1fa51e71340f27e576" },
+    { "name": "Neiv Lotnia", "file": "neiv_lotnia.rpf", "category": "opti", "description": "Aérodrome de Sandy simplifié", "size": 4792832, "sha256": "29a19df994e65763e4ef4397e4a1278f1f1d859c328bbd6baaee285971de60fb", "conflicts": [ "neiv_lotniadark.rpf" ] },
+    { "name": "Kościół Opti", "file": "ofhe_kosciol_opti.rpf", "category": "opti", "description": "Église du nord de la map allégée", "size": 4761088, "sha256": "ac18f5de83d09105477da24c057f189b301103483d8ab4216a9fcb1086b3696f" },
+    { "name": "Neiv Props", "file": "neiv_props.rpf", "category": "opti", "description": "Herbes et petits décors simplifiés", "size": 165376, "sha256": "727b3462f5eb6575678bbabf8ee7743306b90f9188d21d04c51ae0dd8694884e" },
+    { "name": "Neiv Movable Objects", "file": "neiv_movableobj.rpf", "category": "opti", "description": "Objets cassables simplifiés", "size": 143872, "sha256": "6845247f4812971626cd07f0cf6f2d1800bcd39b3964f41b9c7ef54d282477ad" },
+    { "name": "Neiv Remove 2D LOD", "file": "neiv_remove2dlod.rpf", "category": "opti", "description": "Supprime les arbres plats au loin", "size": 2560, "sha256": "201bee28e5eb07bb09f8cf9a194edf66bc6819670b27762b58e6a8a5939a3400" },
+    { "name": "Neiv Low Render", "file": "neiv_lowrender.rpf", "category": "opti", "description": "Décor lointain allégé", "size": 1536, "sha256": "7964fd9cb54e70a1637ca9f14240c8a58bfa260a82b5dbb21dbb2b740a021211" }
   ]
 }
